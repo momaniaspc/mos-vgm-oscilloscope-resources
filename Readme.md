@@ -1,4 +1,7 @@
-# My VGM Oscilloscope View Resources WIP
+# My VGM Oscilloscope View Resources *WIP*
+
+# Check out the old [Google Doc](https://docs.google.com/document/d/e/2PACX-1vRfAMjqIPuyjfmBsirrz4swJvcBiHFHVT622L2W-tz9pKdCArZeP4Sb3O3Mo06VXmVaE1qxLnHixIkv/pub) for now!
+
 All the software and sites I personally use to make my oscilloscope views.\
 In order to make one, you'll need music files, a way to separate the channels/stems, and then the software to visualize them.\
 If you know of any other software/websites I could add here, let me know!
@@ -15,7 +18,7 @@ If you know of any other software/websites I could add here, let me know!
 | Software | Note |
 | :----------------------: | --- |
 | [Davinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | I use this to edit the layout in my videos and for editing stems normally.|
-|[Audacity](https://www.audacityteam.org/download/) | I use this whenever I need to edit audio a little more heavily. (Effects, frequency passes, vocal isolation, etc.|
+|[Audacity](https://www.audacityteam.org/download/) | I use this whenever I need to edit audio a little more heavily. (Effects, frequency passes, vocal isolation, etc.)|
 
 ## Audio File Websites/Resources
 
