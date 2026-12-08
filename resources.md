@@ -73,6 +73,7 @@ I suggest you grab both the 32-bit and 64-bit versions.
 You can check out more components [here](https://www.foobar2000.org/components/tag/game+music). Not all of them can split files, but having a regular player is useful too.
 
 
+
 | Program | Note |
 | :---: | --- |
 |  |  |
@@ -81,9 +82,6 @@ You can check out more components [here](https://www.foobar2000.org/components/t
 |  |  |
 |  |  |
 
-|  |  |
-|  |  |
-|  |  |
 
 
 
