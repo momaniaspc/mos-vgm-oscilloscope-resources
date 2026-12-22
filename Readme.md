@@ -1,6 +1,6 @@
 # My VGM Oscilloscope View Resources *WIP*
 
-# Check out the old [Google Doc](https://docs.google.com/document/d/e/2PACX-1vRfAMjqIPuyjfmBsirrz4swJvcBiHFHVT622L2W-tz9pKdCArZeP4Sb3O3Mo06VXmVaE1qxLnHixIkv/pub) for now!
+# Check out the old [Google Doc](https://docs.google.com/document/d/e/2PACX-1vRfAMjqIPuyjfmBsirrz4swJvcBiHFHVT622L2W-tz9pKdCArZeP4Sb3O3Mo06VXmVaE1qxLnHixIkv/pub) too!
 
 All the software and sites I personally use to make my oscilloscope views.\
 In order to make one, you'll need music files, a way to separate the channels/stems, and then the software to visualize them.
@@ -62,7 +62,7 @@ You'll need the original files in order to get the stems.
 
 # Audio Players and Splitters
 ### [Foobar2000](https://www.foobar2000.org/)
-Foobar is a great program to start with. You'll need certain components for it to separate stems.\
+Foobar is a great program to start with, but there are also better options. You'll need certain components for it to separate stems.\
 I suggest you grab both the 32-bit and 64-bit versions.
 
 | Components | Format | Note |
@@ -73,7 +73,14 @@ I suggest you grab both the 32-bit and 64-bit versions.
 
 You can check out more components [here](https://www.foobar2000.org/components/tag/game+music). Not all of them can split files, but having a regular player is useful too.
 
-
+### Multi-format -> .wav
+| Program | Note |
+| :---: | --- |
+| [Multidumper](https://github.com/maxim-zhao/multidumper) | Command line only. |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 | Program | Note |
 | :---: | --- |
@@ -83,6 +90,10 @@ You can check out more components [here](https://www.foobar2000.org/components/t
 |  |  |
 |  |  |
 
-
-
-
+| Program | Note |
+| :---: | --- |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
